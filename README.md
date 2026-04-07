@@ -223,7 +223,3 @@ python run_vendor_risk.py
 *Built by Bakithi Scott Ngcampalala | Junior Security Administrator @ Open Vantage*
 *LinkedIn: https://www.linkedin.com/in/bakithi-scott-ngcampalala-0051a4105*
 
-Tell me when saved then run:
-pip install matplotlib pandas
-then:
-python run_vendor_risk.py
